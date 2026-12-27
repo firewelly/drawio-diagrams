@@ -1,13 +1,13 @@
 ---
 name: drawio
-slug: drawio-native-diagrams
-displayName: Draw.io Native Diagrams
-version: 1.0.0
+slug: drawio-diagrams
+displayName: Draw.io Diagrams
+version: 1.0.1
 summary: 生成原生 .drawio（mxGraphModel XML）图表并可选导出 PNG/SVG/PDF（嵌入 XML 仍可编辑），覆盖 draw.io CLI、WSL2、macOS、Linux 与 Windows。
 description: Always use when user asks to create, generate, draw, or design a diagram, flowchart, architecture diagram, ER diagram, sequence diagram, class diagram, network diagram, mockup, wireframe, or UI sketch, or mentions draw.io, drawio, drawoi, .drawio files, or diagram export to PNG/SVG/PDF.
 when_to_use: 用户要求创建、绘制或设计图表、流程图、架构图、ER 图、时序图、类图、网络图、线框图，或提到 draw.io / drawio / .drawio 文件以及 PNG/SVG/PDF 导出时使用。
 license: MIT
-homepage: https://github.com/firewelly/drawio-native-diagrams
+homepage: https://github.com/firewelly/drawio-diagrams
 tags: [drawio, diagram, flowchart, architecture, mxgraph, xml]
 metadata:
   skill-author: firewelly

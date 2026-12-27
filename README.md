@@ -1,4 +1,4 @@
-# Draw.io Native Diagrams Skill
+# Draw.io Diagrams Skill
 
 生成原生 `.drawio`（mxGraphModel XML）图表，可选导出 PNG / SVG / PDF（嵌入 XML，导出后仍可在 draw.io 编辑）。覆盖 draw.io CLI 在 WSL2、macOS、Linux、Windows 上的定位与调用。
 
@@ -12,10 +12,10 @@
 ## 安装
 
 ```bash
-skillhub install drawio-native-diagrams --namespace user_e72899b6
+skillhub install drawio-diagrams --namespace user_e72899b6
 ```
 
-或手工把本目录放入 `~/.agents/skills/drawio-native-diagrams/`。
+或手工把本目录放入 `~/.agents/skills/drawio-diagrams/`。
 
 ## 需求
 
